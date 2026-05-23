@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gallery | AK Furniture</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+    <div class="container nav-container">
+
+      <a href="index.html" class="logo">
+        AK Furniture
+      </a>
+
+      <nav class="desktop-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html" class="active-link">Gallery</a>
+        <a href="services.html">Services</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="https://wa.me/2567+256 759 930035" class="whatsapp-btn">
+        WhatsApp
+      </a>
+
+      <button id="menu-btn" class="mobile-btn">
+        ☰
+      </button>
+
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu" class="mobile-menu hidden">
+
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="services.html">Services</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="contact.html">Contact</a>
+
+    </div>
+
+  </header>
+
+  <!-- HERO -->
+  <section class="page-hero gallery-hero">
+
+    <div class="overlay"></div>
+
+    <div class="page-hero-content">
+
+      <span class="section-tag">
+        OUR COLLECTION
+      </span>
+
+      <h1>
+        Timeless Furniture <br>
+        Crafted For Luxury Living
+      </h1>
+
+      <p>
+        Explore modern and antique furniture collections designed around elegance.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- FILTER BUTTONS -->
+  <section class="gallery-filter-section">
+
+    <div class="container">
+
+      <div class="filter-buttons">
+
+        <button class="filter-btn active-filter" data-filter="all">
+          All
+        </button>
+
+        <button class="filter-btn" data-filter="living">
+          Living Room
+        </button>
+
+        <button class="filter-btn" data-filter="bedroom">
+          Bedroom
+        </button>
+
+        <button class="filter-btn" data-filter="dining">
+          Dining
+        </button>
+
+        <button class="filter-btn" data-filter="office">
+          Office
+        </button>
+
+        <button class="filter-btn" data-filter="kitchen">
+          Kitchen
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- GALLERY -->
+  <section class="main-gallery">
+
+    <div class="container">
+
+      <div class="masonry-gallery">
+
+        <!-- ITEM -->
+
+        <div class="gallery-item living">
+          <img src="images/sofa1.jpeg" alt="">
+          <div class="gallery-info">
+            <h3>Luxury Living Room</h3>
+            <a href="https://wa.me/256759930035">
+              Request Design
+            </a>
+          </div>
+        </div>
+
+        <div class="gallery-item dining">
+          <img src="images/dining1.jpeg" alt="">
+          <div class="gallery-info">
+            <h3>Dining Collection</h3>
+            <a href="https://wa.me/256759930035">
+              Request Design
+            </a>
+          </div>
+        </div>
+
+        <div class="gallery-item bedroom">
+          <img src="images/bedroom1.jpeg" alt="">
+          <div class="gallery-info">
+            <h3>Modern Bedroom</h3>
+            <a href="https://wa.me/256759930035">
+              Request Design
+            </a>
+          </div>
+        </div>
+
+        <div class="gallery-item office">
+          <img src="images/WhatsApp Image 2026-05-23 at 2.04.04 PM (1).jpeg" alt="">
+          <div class="gallery-info">
+            <h3>Office Setup</h3>
+            <a href="https://wa.me/256759930035">
+              Request Design
+            </a>
+          </div>
+        </div>
+
+        <div class="gallery-item kitchen">
+          <img src="images/WhatsApp Image 2026-05-23 at 2.04.04 PM (2).jpeg" alt="">
+          <div class="gallery-info">
+            <h3>Kitchen Design</h3>
+            <a href="https://wa.me/256759930035">
+              Request Design
+            </a>
+          </div>
+        </div>
+
+        <div class="gallery-item living">
+          <img src="images/WhatsApp Image 2026-05-23 at 2.04.04 PM.jpeg" alt="">
+          <div class="gallery-info">
+            <h3>Custom Interior</h3>
+            <a href="https://wa.me/256759930035">
+              Request Design
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- IMAGE MODAL -->
+  <div class="image-modal" id="imageModal">
+
+    <span class="close-modal" id="closeModal">
+      &times;
+    </span>
+
+    <img class="modal-image" id="modalImage">
+
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-section">
+
+    <div class="container cta-content">
+
+      <h2>
+        Looking For Something Customized?
+      </h2>
+
+      <p>
+        We create furniture tailored around your dream interior.
+      </p>
+
+      <a href="contact.html" class="primary-btn">
+        Start Your Project
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="container footer-content">
+
+      <h3>AK Furniture</h3>
+
+      <p>
+        Luxury Furniture Crafted In Uganda.
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- JS -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

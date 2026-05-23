@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Catalogue | AK Furniture</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <header class="navbar">
+
+    <div class="container nav-container">
+
+      <a href="index.html" class="logo">
+        AK Furniture
+      </a>
+
+      <nav class="desktop-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="services.html">Services</a>
+        <a href="catalogue.html" class="active-link">Catalogue</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="https://wa.me/256700000000"
+         class="whatsapp-btn">
+         WhatsApp
+      </a>
+
+      <button id="menu-btn" class="mobile-btn">
+        ☰
+      </button>
+
+    </div>
+
+    <!-- MOBILE MENU -->
+
+    <div id="mobile-menu"
+         class="mobile-menu hidden">
+
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="services.html">Services</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="contact.html">Contact</a>
+
+    </div>
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="page-hero catalogue-hero">
+
+    <div class="overlay"></div>
+
+    <div class="page-hero-content">
+
+      <span class="section-tag">
+        PRODUCT CATALOGUE
+      </span>
+
+      <h1>
+        Discover Elegant <br>
+        Furniture Collections
+      </h1>
+
+      <p>
+        Crafted for luxury interiors and timeless living.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- FILTERS -->
+
+  <section class="catalogue-filter-section">
+
+    <div class="container">
+
+      <div class="filter-buttons">
+
+        <button class="filter-btn active-filter" data-filter="all">
+          All
+        </button>
+
+        <button class="filter-btn" data-filter="living">
+          Living Room
+        </button>
+
+        <button class="filter-btn" data-filter="bedroom">
+          Bedroom
+        </button>
+
+        <button class="filter-btn" data-filter="office">
+          Office
+        </button>
+
+        <button class="filter-btn" data-filter="dining">
+          Dining
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRODUCTS -->
+
+  <section class="catalogue-section">
+
+    <div class="container">
+
+      <div class="product-grid">
+
+        <!-- PRODUCT -->
+
+        <div class="product-card living">
+
+          <div class="product-image">
+
+            <img src="images/product1.jpeg" alt="">
+
+          </div>
+
+          <div class="product-content">
+
+            <span class="product-category">
+              Living Room
+            </span>
+
+            <h3>
+              Luxury Modern Sofa
+            </h3>
+
+            <p>
+              Elegant premium sofa crafted for modern interiors.
+            </p>
+
+            <div class="product-bottom">
+
+              <span class="product-price">
+                UGX 2.5M
+              </span>
+
+                <a href="contact.html?product=Luxury Modern Sofa"
+                    class="view-btn">
+    
+                    Request Design
+                </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT -->
+
+        <div class="product-card dining">
+
+          <div class="product-image">
+
+            <img src="images/product2.jpeg" alt="">
+
+          </div>
+
+          <div class="product-content">
+
+            <span class="product-category">
+              Dining
+            </span>
+
+            <h3>
+              Dining Collection
+            </h3>
+
+            <p>
+              Stylish dining furniture designed for elegance and comfort.
+            </p>
+
+            <div class="product-bottom">
+
+              <span class="product-price">
+                UGX 3.2M
+              </span>
+
+              <a href="contact.html?product=Dining Collection"
+                 class="view-btn">
+
+                 Request Design
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT -->
+
+        <div class="product-card bedroom">
+
+          <div class="product-image">
+
+            <img src="images/product3.jpeg" alt="">
+
+          </div>
+
+          <div class="product-content">
+
+            <span class="product-category">
+              Bedroom
+            </span>
+
+            <h3>
+              Master Bedroom Set
+            </h3>
+
+            <p>
+              Premium bedroom setup designed for timeless comfort.
+            </p>
+
+            <div class="product-bottom">
+
+              <span class="product-price">
+                UGX 4.1M
+              </span>
+
+              <a href="contact.html?product=Master Bedroom Set"
+                class="view-btn">
+
+                Request Design
+
+            </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRODUCT MODAL -->
+
+  <!-- <div class="product-modal" id="productModal">
+
+    <div class="product-modal-content">
+
+      <span class="close-product-modal" id="closeProductModal">
+        &times;
+      </span>
+
+      <div class="product-modal-grid">
+
+        <div>
+
+          <img id="modalProductImage"
+               class="modal-product-image">
+
+        </div>
+
+        <div class="modal-product-info">
+
+          <span class="section-tag">
+            AK FURNITURE
+          </span>
+
+          <h2 id="modalProductName"></h2>
+
+          <p id="modalProductDescription"></p>
+
+          <h3 id="modalProductPrice"></h3>
+
+          <a href="https://wa.me/256759930035"
+             class="primary-btn">
+
+             Inquire On WhatsApp
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div> -->
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <div class="container footer-content">
+
+      <h3>AK Furniture</h3>
+
+      <p>
+        Luxury Furniture Crafted In Uganda.
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- JS -->
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
